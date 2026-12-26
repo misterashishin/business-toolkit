@@ -1,0 +1,62 @@
+{
+  "name": "business-tools",
+  "version": "3.0.0",
+  "description": "Open-source, privacy-first toolbox of 241 on-device business, developer, student, print and file utilities",
+  "scripts": {
+    "dev": "node scripts/prepare-vendor.mjs && next dev",
+    "build": "node scripts/prepare-vendor.mjs && next build && node scripts/build-sw.mjs",
+    "preview": "node scripts/preview.mjs",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "mobile:sync": "npm run build && cap sync",
+    "mobile:android": "cap open android",
+    "mobile:ios": "cap open ios"
+  },
+  "type": "module",
+  "dependencies": {
+    "@capacitor/android": "9.2.1",
+    "@capacitor/core": "9.2.1",
+    "@capacitor/ios": "9.2.1",
+    "@zxing/browser": "0.2.1",
+    "@zxing/library": "0.23.0",
+    "docx": "9.21.0",
+    "exceljs": "4.4.0",
+    "exifr": "7.1.3",
+    "jsbarcode": "3.12.3",
+    "jszip": "3.10.2",
+    "lucide-react": "1.96.0",
+    "mammoth": "1.13.1",
+    "next": "16.5.3",
+    "papaparse": "5.7.2",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "piexifjs": "1.0.6",
+    "qrcode": "1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.1",
+    "@types/jsbarcode": "3.11.4",
+    "@types/node": "26.6.12",
+    "@types/papaparse": "5.5.3",
+    "@types/piexifjs": "1.0.0",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SaturnixSolutions/business-tools.git"
+  },
+  "homepage": "https://github.com/SaturnixSolutions/business-tools",
+  "bugs": {
+    "url": "https://github.com/SaturnixSolutions/business-tools/issues"
+  }
+}

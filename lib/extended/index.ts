@@ -1,0 +1,10 @@
+import {developer} from './developer.ts';
+import {textUtilities} from './text.ts';
+import {student} from './student.ts';
+import {units} from './units.ts';
+import {business} from './business.ts';
+import {fileUtilities} from './files.ts';
+import {printUtilities} from './print.ts';
+export const extendedEntries=[...developer,...textUtilities,...student,...units,...business,...fileUtilities,...printUtilities];
+export const extendedTools=extendedEntries.map(e=>e.tool);
+export const extendedHandlers=new Map(extendedEntries.map(e=>[e.tool.id,e.run]));
