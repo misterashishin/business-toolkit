@@ -1,6 +1,8 @@
-# Business Tools
+# Business Toolkit
 
 A free, open-source toolbox for business owners, teams, developers, students and anyone who needs to get a task done quickly. Convert, scan and print documents, process images, run calculations, transform data and use developer utilities — directly in a web browser or an installable Progressive Web App (PWA).
+
+[**Open Business Toolkit →**](https://tools.misterashish.in/) · [Report a bug](https://github.com/misterashishin/business-toolkit/issues/new?template=bug_report.md) · [Suggest a tool](https://github.com/misterashishin/business-toolkit/issues/new?template=feature_request.md) · [Contribute](CONTRIBUTING.md)
 
 **241 working utilities · 13 categories · No accounts · No database · No file uploads · MIT license**
 
@@ -52,8 +54,8 @@ See the complete [tool catalogue](TOOLS.md). Use the search or category director
 Requirements: Node.js 24+ and npm.
 
 ```bash
-git clone https://github.com/SaturnixSolutions/business-tools.git
-cd business-tools
+git clone https://github.com/misterashishin/business-toolkit.git
+cd business-toolkit
 npm ci
 npm run dev
 ```
@@ -71,9 +73,11 @@ npm run preview
 
 Production code is exported to `out/` with no server-side runtime. Serve that directory over HTTPS with a static web host. Build scripts also copy the required PDF worker, fonts, character maps and WASM assets into the export; the service worker prepares a versioned offline cache.
 
-### GitHub Pages
+### Deployment
 
-Enable **Settings → Pages → Build and deployment → Source → GitHub Actions** once. The included Pages workflow builds and deploys when changes are pushed to `main`, or when manually dispatched. For a different subdirectory host, set `NEXT_PUBLIC_BASE_PATH` (e.g. `/business-tools`) during build and preview. Leave it unset for a root-hosted site or native mobile build.
+The production site is [tools.misterashish.in](https://tools.misterashish.in/). Deploy the static export using `npm run build` and publish the `out/` directory. For a static host such as Vercel (Other framework preset), use that output directory. Keep the hashed assets, generated service worker and complete tool route directories together. For a subdirectory host, set `NEXT_PUBLIC_BASE_PATH` (e.g. `/business-toolkit`) during build and preview; leave it unset for the live custom domain or native wrapper.
+
+Every tool has an individual, bookmarkable route (for example, [Image Converter](https://tools.misterashish.in/tools/image-convert/)). Older hash links continue to work. The production build produces a sitemap and robots file for search engines.
 
 ### Install on desktop and mobile
 
@@ -98,6 +102,10 @@ Native SDKs, platform-specific permissions and signing are required separately. 
 Next.js App Router, TypeScript, React, static export, Canvas, PDF.js, pdf-lib, ExcelJS, Mammoth, docx, JSZip, Papa Parse, QRCode, JsBarcode, ZXing and EXIF libraries. Tool-specific engines load on demand. The app can be self-hosted; no credentials or API keys are required.
 
 CI runs type checking, automated catalogue, validation and processing-engine tests and a production build on pushes and pull requests. The optional local [browser smoke suite](docs/verification.md) exercises all tool forms with synthetic files. See [CONTRIBUTING.md](CONTRIBUTING.md) for adding tools, and [SECURITY.md](SECURITY.md) for responsible disclosure.
+
+## Community
+
+Use the public issue tracker for reproducible bugs and practical feature requests. Share synthetic examples only, never customer files or credentials. See the [roadmap](docs/roadmap.md) for areas where contributions are especially useful.
 
 ## License
 

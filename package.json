@@ -6,6 +6,7 @@
     "dev": "node scripts/prepare-vendor.mjs && next dev",
     "build": "node scripts/prepare-vendor.mjs && next build && node scripts/build-sw.mjs",
     "preview": "node scripts/preview.mjs",
+    "test:export": "node --experimental-strip-types scripts/verify-export.mjs",
     "typecheck": "next typegen && tsc --noEmit",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
     "mobile:sync": "npm run build && cap sync",
@@ -53,10 +54,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SaturnixSolutions/business-tools.git"
+    "url": "git+https://github.com/misterashishin/business-toolkit.git"
   },
-  "homepage": "https://github.com/SaturnixSolutions/business-tools",
+  "homepage": "https://tools.misterashish.in/",
   "bugs": {
-    "url": "https://github.com/SaturnixSolutions/business-tools/issues"
+    "url": "https://github.com/misterashishin/business-toolkit/issues"
   }
 }

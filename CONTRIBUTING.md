@@ -2,7 +2,7 @@
 
 Business Tools welcomes contributions that make everyday business tools more reliable, inclusive, private and accessible.
 
-1. Check existing issues. Open an issue for substantial changes so the scope can be discussed.
+1. Check [existing issues](https://github.com/misterashishin/business-toolkit/issues). Open an issue for substantial changes so the scope can be discussed.
 2. Fork the repository and create a focused branch.
 3. Install Node.js 24+, run `npm ci`, and start with `npm run dev`.
 4. Add or update automated tests for behavioral changes. Run `npm run typecheck`, `npm test`, and `npm run build`.
@@ -19,4 +19,4 @@ Business Tools welcomes contributions that make everyday business tools more rel
 - For financial calculations, specify assumptions, handle division by zero, and do not present outputs as official tax or compliance advice.
 - Respect the MIT license and only contribute material you have the right to share.
 
-Be respectful, constructive and specific in discussions.
+Be respectful, constructive and specific in discussions. Explore the [roadmap](docs/roadmap.md) for areas where help is welcome.

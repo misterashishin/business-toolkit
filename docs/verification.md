@@ -10,6 +10,16 @@ Version 3.0.0 contains 241 distinct utilities. The following checks were complet
 
 Physical printers, flatbed scanner drivers, native app signing and every device/browser combination were not tested. Browser-based print jobs must be confirmed in the browser or operating-system print interface.
 
+## Discoverability and release verification
+
+The discoverability update added three automated routing and feedback tests
+(159 Node tests total), 241 prerendered tool routes, and a production export
+check that validates each route, canonical URL, sitemap entry and interactive
+tool form. Run `npm run test:export` after building to reproduce this check.
+
+The earlier 241-tool browser run documented above is not a substitute for
+browser regression testing of later releases.
+
 ## Reproduce the optional browser smoke test
 
 From the repository root, build and start the preview server:
